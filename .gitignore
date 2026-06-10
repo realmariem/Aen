@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Environment variables (never commit this)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+venv/
+aenhance/

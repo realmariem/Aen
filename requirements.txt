@@ -1,0 +1,26 @@
+# Server
+fastapi
+uvicorn[standard]
+
+
+# LangGraph + LLM
+langgraph
+langchain-core
+langchain-groq
+
+# Memory
+qdrant-client
+sentence-transformers
+
+# Config
+pydantic-settings
+
+# Voice -- not for now
+#openai
+#elevenlabs
+
+# Utilities
+python-dotenv
+pydantic
+aiofiles
+python-multipart
